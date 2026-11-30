@@ -4,7 +4,7 @@
   "topics": {
     "leadership": {
       "title": "First Presidency and Quorum of the Twelve Apostles",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "asOf": "Sustained at the October 2026 general conference (196th Semiannual, October 3–4, 2026). No changes announced on Newsroom from then through the verification date.",
       "firstPresidency": [
         { "name": "Dallin H. Oaks", "role": "President of the Church; prophet, seer, and revelator" },
@@ -36,7 +36,7 @@
     },
     "handbook": {
       "title": "General Handbook: latest update",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "latestUpdate": "October 2026",
       "highlights": [
         "Throughout: references to \"the United States and Canada\" changed to \"the United States\", because the Canada Area now has its own area office.",
@@ -50,7 +50,7 @@
     },
     "generalConference": {
       "title": "General conference dates",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "latest": {
         "name": "196th Semiannual General Conference",
         "dates": "October 3–4, 2026",
@@ -58,12 +58,13 @@
       },
       "next": {
         "name": "197th Annual General Conference",
-        "dates": null,
-        "note": "Dates not yet announced on official sources as of the verification date."
+        "dates": "April 3–4, 2027",
+        "note": "Dates from the Church's official 2027 calendar of churchwide broadcasts on Newsroom (live sessions April 3 and 4 at 10:00 a.m. and 2:00 p.m. MDT); recorded 2026-11-30."
       },
       "sources": [
         { "title": "October 2026 general conference", "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10?lang=eng" },
-        { "title": "Newsroom", "url": "https://newsroom.churchofjesuschrist.org/" }
+        { "title": "Newsroom", "url": "https://newsroom.churchofjesuschrist.org/" },
+        { "title": "2027 Calendar of Churchwide Broadcasts and Key Events (Newsroom)", "url": "https://newsroom.churchofjesuschrist.org/event/2027-calendar-of-churchwide-broadcasts-and-key-events" }
       ]
     }
   }
