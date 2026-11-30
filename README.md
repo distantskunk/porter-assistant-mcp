@@ -14,6 +14,8 @@ A small, read-only [MCP](https://modelcontextprotocol.io) server for **Porter As
 | `search_library` | Searches the library. Topic search returns ranked passages. A query in double quotes is a quote check: it finds the exact wording (case and punctuation ignored, `…` allows a gap) or says it isn't there and shows the closest passages. |
 | `get_passage` | Full text of a passage, ready to quote, with its citation, resolved footnotes and any attribution note, plus neighbors for context. |
 | `list_library` | The works, or one work's chapters and section headings. |
+| `come_follow_me` | The Come, Follow Me reading, lesson and link for a date (default: today in Mountain Time), plus next week's. Built from the plugin's schedule file by `scripts/build_cfm.py`. |
+| `current_facts` | Dated, sourced facts: current First Presidency and Quorum of the Twelve, the latest General Handbook update, and general conference dates. Each topic says when it was last verified and is marked STALE after 45 days. |
 
 ## The library
 
@@ -42,6 +44,14 @@ python3 scripts/build_library.py <path-to-plugin>/skills/gospel-study/references
 ```
 
 Passage IDs are stable as long as the source texts don't change.
+
+## Current facts and the weekly check
+
+`data/current.json` holds the time-sensitive facts. Each topic has `verifiedOn` and `sources`. A weekly scheduled Claude task (the Porter facts check) reads the official pages, updates this file, redeploys, and messages Ken only when a fact changes. Rules for any edit, by hand or by the check:
+
+- Change a fact only from an official page (ChurchofJesusChrist.org, including Newsroom). Add that page to `sources`.
+- Bump `verifiedOn` only for topics actually re-checked.
+- If official sources disagree or a page can't be read, leave the topic as is and report it.
 
 ## Development
 

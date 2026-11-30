@@ -1,0 +1,70 @@
+{
+  "about": "Time-sensitive facts for Porter Assistant. Each topic records when it was last checked against official sources (verifiedOn) and where. Updated by the weekly Porter facts check; edit by hand only with a source.",
+  "staleAfterDays": 45,
+  "topics": {
+    "leadership": {
+      "title": "First Presidency and Quorum of the Twelve Apostles",
+      "verifiedOn": "2026-11-29",
+      "asOf": "Sustained at the October 2026 general conference (196th Semiannual, October 3–4, 2026). No changes announced on Newsroom from then through the verification date.",
+      "firstPresidency": [
+        { "name": "Dallin H. Oaks", "role": "President of the Church; prophet, seer, and revelator" },
+        { "name": "Henry B. Eyring", "role": "First Counselor in the First Presidency" },
+        { "name": "D. Todd Christofferson", "role": "Second Counselor in the First Presidency" }
+      ],
+      "quorumOfTheTwelve": {
+        "president": "Henry B. Eyring",
+        "actingPresident": "Dieter F. Uchtdorf",
+        "membersInSeniority": [
+          "Dieter F. Uchtdorf",
+          "David A. Bednar",
+          "Quentin L. Cook",
+          "Neil L. Andersen",
+          "Ronald A. Rasband",
+          "Gary E. Stevenson",
+          "Dale G. Renlund",
+          "Gerrit W. Gong",
+          "Ulisses Soares",
+          "Patrick Kearon",
+          "Gérald Caussé",
+          "Clark G. Gilbert"
+        ]
+      },
+      "sources": [
+        { "title": "Sustaining of General Authorities, Area Seventies, and General Officers, October 2026 general conference", "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/11christofferson?lang=eng" },
+        { "title": "Newsroom", "url": "https://newsroom.churchofjesuschrist.org/" }
+      ]
+    },
+    "handbook": {
+      "title": "General Handbook: latest update",
+      "verifiedOn": "2026-11-29",
+      "latestUpdate": "October 2026",
+      "highlights": [
+        "Throughout: references to \"the United States and Canada\" changed to \"the United States\", because the Canada Area now has its own area office.",
+        "Throughout: Young Women \"classes\" renamed \"age-groups\", with updated age-group names.",
+        "5.2.1 (Area Presidency): wording now refers to \"members of the Area Presidency\" instead of counselors assisting the president."
+      ],
+      "note": "Highlights only. Answer policy questions from the current section of the Handbook, not from this summary.",
+      "sources": [
+        { "title": "General Handbook: Summary of Recent Updates", "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/summary-of-recent-updates?lang=eng" }
+      ]
+    },
+    "generalConference": {
+      "title": "General conference dates",
+      "verifiedOn": "2026-11-29",
+      "latest": {
+        "name": "196th Semiannual General Conference",
+        "dates": "October 3–4, 2026",
+        "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10?lang=eng"
+      },
+      "next": {
+        "name": "197th Annual General Conference",
+        "dates": null,
+        "note": "Dates not yet announced on official sources as of the verification date."
+      },
+      "sources": [
+        { "title": "October 2026 general conference", "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10?lang=eng" },
+        { "title": "Newsroom", "url": "https://newsroom.churchofjesuschrist.org/" }
+      ]
+    }
+  }
+}

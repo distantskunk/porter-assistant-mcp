@@ -1,0 +1,483 @@
+{
+ "source": "Porter Assistant come-follow-me-schedule.md (copied from ChurchofJesusChrist.org tables of contents)",
+ "years": [
+  {
+   "year": 2026,
+   "course": "Old Testament",
+   "manual": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng",
+   "weeks": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-29",
+     "label": "Nov 23–29",
+     "reading": "Amos; Obadiah; Jonah",
+     "lesson": "48",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48?lang=eng"
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "label": "Nov 30–Dec 6",
+     "reading": "Micah; Nahum; Habakkuk; Zephaniah",
+     "lesson": "49",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng"
+    },
+    {
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "label": "Dec 7–13",
+     "reading": "Haggai 1–2; Zechariah 1–4; 7–14",
+     "lesson": "50",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng"
+    },
+    {
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "label": "Dec 14–20",
+     "reading": "Malachi",
+     "lesson": "51",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
+    },
+    {
+     "start": "2026-12-21",
+     "end": "2026-12-27",
+     "label": "Dec 21–27",
+     "reading": "Christmas",
+     "lesson": "52",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng"
+    }
+   ],
+   "notes": [
+    "Primary, through the end of 2026: fifth-Sunday lessons come from Appendix B (https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/54-appendix-b?lang=eng). The last 2026 fifth Sunday is Nov 29."
+   ]
+  },
+  {
+   "year": 2027,
+   "course": "New Testament",
+   "manual": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027?lang=eng",
+   "weeks": [
+    {
+     "start": "2026-12-28",
+     "end": "2027-01-03",
+     "label": "Dec 28, 2026–Jan 3",
+     "reading": "Matthew 1; Luke 1",
+     "lesson": "01",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/01?lang=eng"
+    },
+    {
+     "start": "2027-01-04",
+     "end": "2027-01-10",
+     "label": "Jan 4–10",
+     "reading": "Matthew 2; Luke 2",
+     "lesson": "02",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/02?lang=eng"
+    },
+    {
+     "start": "2027-01-11",
+     "end": "2027-01-17",
+     "label": "Jan 11–17",
+     "reading": "John 1",
+     "lesson": "03",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/03?lang=eng"
+    },
+    {
+     "start": "2027-01-18",
+     "end": "2027-01-24",
+     "label": "Jan 18–24",
+     "reading": "Matthew 3; Mark 1; Luke 3",
+     "lesson": "04",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/04?lang=eng"
+    },
+    {
+     "start": "2027-01-25",
+     "end": "2027-01-31",
+     "label": "Jan 25–31",
+     "reading": "Matthew 4; Luke 4–5",
+     "lesson": "05",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/05?lang=eng"
+    },
+    {
+     "start": "2027-02-01",
+     "end": "2027-02-07",
+     "label": "Feb 1–7",
+     "reading": "John 2–4",
+     "lesson": "06",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/06?lang=eng"
+    },
+    {
+     "start": "2027-02-08",
+     "end": "2027-02-14",
+     "label": "Feb 8–14",
+     "reading": "Matthew 5; Luke 6",
+     "lesson": "07",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/07?lang=eng"
+    },
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-21",
+     "label": "Feb 15–21",
+     "reading": "Matthew 6–7",
+     "lesson": "08",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/08?lang=eng"
+    },
+    {
+     "start": "2027-02-22",
+     "end": "2027-02-28",
+     "label": "Feb 22–28",
+     "reading": "Matthew 8; Mark 2–4; Luke 7",
+     "lesson": "09",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=eng"
+    },
+    {
+     "start": "2027-03-01",
+     "end": "2027-03-07",
+     "label": "Mar 1–7",
+     "reading": "Matthew 9–10; Mark 5; Luke 9",
+     "lesson": "10",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/10?lang=eng"
+    },
+    {
+     "start": "2027-03-08",
+     "end": "2027-03-14",
+     "label": "Mar 8–14",
+     "reading": "Matthew 11–12; Luke 11",
+     "lesson": "11",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/11?lang=eng"
+    },
+    {
+     "start": "2027-03-15",
+     "end": "2027-03-21",
+     "label": "Mar 15–21",
+     "reading": "Matthew 13; Luke 8; 13",
+     "lesson": "12",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/12?lang=eng"
+    },
+    {
+     "start": "2027-03-22",
+     "end": "2027-03-28",
+     "label": "Mar 22–28",
+     "reading": "Easter",
+     "lesson": "14",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/14?lang=eng"
+    },
+    {
+     "start": "2027-03-29",
+     "end": "2027-04-04",
+     "label": "Mar 29–Apr 4",
+     "reading": "Matthew 14; Mark 6; John 5–6",
+     "lesson": "13",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/13?lang=eng"
+    },
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-11",
+     "label": "Apr 5–11",
+     "reading": "Matthew 15–17; Mark 7–9",
+     "lesson": "15",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/15?lang=eng"
+    },
+    {
+     "start": "2027-04-12",
+     "end": "2027-04-18",
+     "label": "Apr 12–18",
+     "reading": "Matthew 18; Luke 10",
+     "lesson": "16",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/16?lang=eng"
+    },
+    {
+     "start": "2027-04-19",
+     "end": "2027-04-25",
+     "label": "Apr 19–25",
+     "reading": "John 7–10",
+     "lesson": "17",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/17?lang=eng"
+    },
+    {
+     "start": "2027-04-26",
+     "end": "2027-05-02",
+     "label": "Apr 26–May 2",
+     "reading": "Luke 12–17; John 11",
+     "lesson": "18",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/18?lang=eng"
+    },
+    {
+     "start": "2027-05-03",
+     "end": "2027-05-09",
+     "label": "May 3–9",
+     "reading": "Matthew 19–20; Mark 10; Luke 18",
+     "lesson": "19",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/19?lang=eng"
+    },
+    {
+     "start": "2027-05-10",
+     "end": "2027-05-16",
+     "label": "May 10–16",
+     "reading": "Matthew 21–23; Mark 11; Luke 19–20; John 12",
+     "lesson": "20",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/20?lang=eng"
+    },
+    {
+     "start": "2027-05-17",
+     "end": "2027-05-23",
+     "label": "May 17–23",
+     "reading": "Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21",
+     "lesson": "21",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/21?lang=eng"
+    },
+    {
+     "start": "2027-05-24",
+     "end": "2027-05-30",
+     "label": "May 24–30",
+     "reading": "Matthew 26; Mark 14; John 13",
+     "lesson": "22",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/22?lang=eng"
+    },
+    {
+     "start": "2027-05-31",
+     "end": "2027-06-06",
+     "label": "May 31–Jun 6",
+     "reading": "John 14–17",
+     "lesson": "23",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/23?lang=eng"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-13",
+     "label": "Jun 7–13",
+     "reading": "Luke 22; John 18",
+     "lesson": "24",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/24?lang=eng"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-20",
+     "label": "Jun 14–20",
+     "reading": "Matthew 27; Mark 15; Luke 23; John 19",
+     "lesson": "25",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/25?lang=eng"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-27",
+     "label": "Jun 21–27",
+     "reading": "Matthew 28; Mark 16; Luke 24; John 20–21",
+     "lesson": "26",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/26?lang=eng"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-04",
+     "label": "Jun 28–Jul 4",
+     "reading": "Acts 1–5",
+     "lesson": "27",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=eng"
+    },
+    {
+     "start": "2027-07-05",
+     "end": "2027-07-11",
+     "label": "Jul 5–11",
+     "reading": "Acts 6–9",
+     "lesson": "28",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=eng"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-18",
+     "label": "Jul 12–18",
+     "reading": "Acts 10–15",
+     "lesson": "29",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=eng"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-25",
+     "label": "Jul 19–25",
+     "reading": "Acts 16–21",
+     "lesson": "30",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=eng"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-08-01",
+     "label": "Jul 26–Aug 1",
+     "reading": "Acts 22–28",
+     "lesson": "31",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/31?lang=eng"
+    },
+    {
+     "start": "2027-08-02",
+     "end": "2027-08-08",
+     "label": "Aug 2–8",
+     "reading": "Romans 1–6",
+     "lesson": "32",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/32?lang=eng"
+    },
+    {
+     "start": "2027-08-09",
+     "end": "2027-08-15",
+     "label": "Aug 9–15",
+     "reading": "Romans 7–16",
+     "lesson": "33",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/33?lang=eng"
+    },
+    {
+     "start": "2027-08-16",
+     "end": "2027-08-22",
+     "label": "Aug 16–22",
+     "reading": "1 Corinthians 1–7",
+     "lesson": "34",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/34?lang=eng"
+    },
+    {
+     "start": "2027-08-23",
+     "end": "2027-08-29",
+     "label": "Aug 23–29",
+     "reading": "1 Corinthians 8–13",
+     "lesson": "35",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/35?lang=eng"
+    },
+    {
+     "start": "2027-08-30",
+     "end": "2027-09-05",
+     "label": "Aug 30–Sep 5",
+     "reading": "1 Corinthians 14–16",
+     "lesson": "36",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/36?lang=eng"
+    },
+    {
+     "start": "2027-09-06",
+     "end": "2027-09-12",
+     "label": "Sep 6–12",
+     "reading": "2 Corinthians 1–7",
+     "lesson": "37",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/37?lang=eng"
+    },
+    {
+     "start": "2027-09-13",
+     "end": "2027-09-19",
+     "label": "Sep 13–19",
+     "reading": "2 Corinthians 8–13",
+     "lesson": "38",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/38?lang=eng"
+    },
+    {
+     "start": "2027-09-20",
+     "end": "2027-09-26",
+     "label": "Sep 20–26",
+     "reading": "Galatians",
+     "lesson": "39",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/39?lang=eng"
+    },
+    {
+     "start": "2027-09-27",
+     "end": "2027-10-03",
+     "label": "Sep 27–Oct 3",
+     "reading": "Ephesians",
+     "lesson": "40",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/40?lang=eng"
+    },
+    {
+     "start": "2027-10-04",
+     "end": "2027-10-10",
+     "label": "Oct 4–10",
+     "reading": "Philippians; Colossians",
+     "lesson": "41",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/41?lang=eng"
+    },
+    {
+     "start": "2027-10-11",
+     "end": "2027-10-17",
+     "label": "Oct 11–17",
+     "reading": "1 and 2 Thessalonians",
+     "lesson": "42",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/42?lang=eng"
+    },
+    {
+     "start": "2027-10-18",
+     "end": "2027-10-24",
+     "label": "Oct 18–24",
+     "reading": "1 and 2 Timothy; Titus; Philemon",
+     "lesson": "43",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/43?lang=eng"
+    },
+    {
+     "start": "2027-10-25",
+     "end": "2027-10-31",
+     "label": "Oct 25–31",
+     "reading": "Hebrews 1–6",
+     "lesson": "44",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/44?lang=eng"
+    },
+    {
+     "start": "2027-11-01",
+     "end": "2027-11-07",
+     "label": "Nov 1–7",
+     "reading": "Hebrews 7–13",
+     "lesson": "45",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/45?lang=eng"
+    },
+    {
+     "start": "2027-11-08",
+     "end": "2027-11-14",
+     "label": "Nov 8–14",
+     "reading": "James",
+     "lesson": "46",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/46?lang=eng"
+    },
+    {
+     "start": "2027-11-15",
+     "end": "2027-11-21",
+     "label": "Nov 15–21",
+     "reading": "1 and 2 Peter",
+     "lesson": "47",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/47?lang=eng"
+    },
+    {
+     "start": "2027-11-22",
+     "end": "2027-11-28",
+     "label": "Nov 22–28",
+     "reading": "1–3 John; Jude",
+     "lesson": "48",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/48?lang=eng"
+    },
+    {
+     "start": "2027-11-29",
+     "end": "2027-12-05",
+     "label": "Nov 29–Dec 5",
+     "reading": "Revelation 1–5",
+     "lesson": "49",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=eng"
+    },
+    {
+     "start": "2027-12-06",
+     "end": "2027-12-12",
+     "label": "Dec 6–12",
+     "reading": "Revelation 6–14",
+     "lesson": "50",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/50?lang=eng"
+    },
+    {
+     "start": "2027-12-13",
+     "end": "2027-12-19",
+     "label": "Dec 13–19",
+     "reading": "Revelation 15–22",
+     "lesson": "51",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/51?lang=eng"
+    },
+    {
+     "start": "2027-12-20",
+     "end": "2027-12-26",
+     "label": "Dec 20–26",
+     "reading": "Christmas",
+     "lesson": "52",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/52?lang=eng"
+    }
+   ],
+   "notes": [
+    "Note: the Easter lesson (14) falls in the week before lesson 13 in 2027. That's the manual's own order, not an error.",
+    "Guidance pages: \"Reading the Epistles\" (lesson `31a`, before Romans) and \"Reading the Book of Revelation\" (lesson `48a`).",
+    "Primary fast-Sunday lessons, 2027 (one per month, taught on fast Sunday): instructions (https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/54-appendix-b/000-instructions?lang=eng). Monthly topics: Jan, Heavenly Father's plan · Feb, prayer · Mar, prophets and scripture · Apr, commandments · May, baptism and confirmation · Jun, the Church · Jul, family · Aug, inviting others · Sep, learning and growing · Oct, serving others · Nov, priesthood power · Dec, the house of the Lord."
+   ]
+  }
+ ]
+}
