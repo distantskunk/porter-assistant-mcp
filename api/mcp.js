@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.1";
+const VERSION = "0.3.2";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -16,15 +16,12 @@ const workParam = z
   .describe("Limit to one work: jtc (Jesus the Christ), aof (The Articles of Faith), ga (The Great Apostasy), dby (Discourses of Brigham Young), lof (Lectures on Faith)");
 
 const INSTRUCTIONS = [
-  "Porter Assistant's tools for Latter-day Saint gospel study. Unofficial; not a Church product.",
-  "check_scripture_references: use before linking scripture. It normalizes references, returns links to the verse on ChurchofJesusChrist.org, and rejects books or chapters that don't exist.",
-  "search_library, get_passage, list_library: Porter's library of five public-domain works (Jesus the Christ, The Articles of Faith, The Great Apostasy, Discourses of Brigham Young, Lectures on Faith). Source type: Historical Commentary, not official doctrine.",
-  "Quoting: quote only text returned by get_passage, exactly as returned, and give its citation string. Search snippets are excerpts for finding passages; fetch the passage before quoting.",
-  "To check whether a quotation is real, call search_library with the quotation in double quotes. Zero exact matches means the wording is not in these works; say so and show the closest passage instead.",
-  "Never show passage IDs (like jtc.33.51) to the user; they are lookup keys. Cite paragraph numbers only when the citation string includes one (they are printed in the book).",
-  "When a passage has an attribution note, follow it (for example, Talmage quoting another author).",
-  "come_follow_me: this week's (or any date's) Come, Follow Me reading and lesson link. Pass the user's local date when you know it.",
-  "current_facts: use it first, before any web search, for questions like who the prophet or President of the Church is, who is in the First Presidency, who the President or acting President of the Quorum of the Twelve is, who the apostles are or their seniority, when the General Handbook was last updated, or when general conference is. It gives dated facts about current Church leadership, the latest General Handbook update and general conference dates, each with its official sources and the date it was last verified. Cite the sources, not the tool. If a fact is marked STALE, or the question is about news from the last few days, read the live source before answering.",
+  "Porter Assistant: unofficial study tools for The Church of Jesus Christ of Latter-day Saints; not a Church product.",
+  "For any question about the Church (doctrine, scripture, history, leaders, policies, or whether a leader said something), load the porter-assistant gospel-study skill first if it's available, and follow it. Even without it:",
+  "- Quote only wording you read in full on an official page or got from get_passage. Never quote from a search snippet. If you can't verify a quote, say so.",
+  "- Policy and current facts: cite ChurchofJesusChrist.org; news sites are context, not sources.",
+  "- Contested history: give the facts and the Church's own treatment (Gospel Topics essays), with sources. No verdict of your own; don't overstate what an official statement says.",
+  "Tools: current_facts first for current leaders, the latest Handbook update and conference dates (cite its sources, not the tool; if STALE or about the last few days, check live). come_follow_me for any date's reading (pass the user's local date). search_library/get_passage for the five public-domain works (Talmage, Brigham Young, Lectures on Faith; Historical Commentary): put a quotation in double quotes to check it, quote only get_passage text with its citation, follow attribution notes, never show passage IDs. check_scripture_references before linking scripture.",
 ].join("\n");
 
 function asText(obj) {
