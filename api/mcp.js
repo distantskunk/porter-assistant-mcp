@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.0";
+const VERSION = "0.3.1";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -24,7 +24,7 @@ const INSTRUCTIONS = [
   "Never show passage IDs (like jtc.33.51) to the user; they are lookup keys. Cite paragraph numbers only when the citation string includes one (they are printed in the book).",
   "When a passage has an attribution note, follow it (for example, Talmage quoting another author).",
   "come_follow_me: this week's (or any date's) Come, Follow Me reading and lesson link. Pass the user's local date when you know it.",
-  "current_facts: dated facts about current Church leadership, the latest General Handbook update and general conference dates, each with its official sources and the date it was last verified. Cite the sources, not the tool. If a fact is marked STALE, or the question is about news from the last few days, read the live source before answering.",
+  "current_facts: use it first, before any web search, for questions like who the prophet or President of the Church is, who is in the First Presidency, who the President or acting President of the Quorum of the Twelve is, who the apostles are or their seniority, when the General Handbook was last updated, or when general conference is. It gives dated facts about current Church leadership, the latest General Handbook update and general conference dates, each with its official sources and the date it was last verified. Cite the sources, not the tool. If a fact is marked STALE, or the question is about news from the last few days, read the live source before answering.",
 ].join("\n");
 
 function asText(obj) {
@@ -152,6 +152,7 @@ function buildServer() {
     {
       title: "Come, Follow Me for a date",
       description:
+        "Use this for \"what's this week's Come, Follow Me\" and similar questions, before searching the web. " +
         "Get the Come, Follow Me—For Home and Church reading for a date (default: today in Mountain Time): " +
         "the week, scripture block, lesson number and link to the lesson on ChurchofJesusChrist.org, plus next " +
         "week's reading and notes such as Primary fifth-Sunday or fast-Sunday lessons. Covers late 2026 (Old " +
@@ -173,7 +174,10 @@ function buildServer() {
     {
       title: "Current Church facts",
       description:
-        "Dated, sourced facts that change over time: leadership (First Presidency and Quorum of the Twelve in " +
+        "Use this first, before searching the web, for who currently leads The Church of Jesus Christ of Latter-day " +
+        "Saints: the prophet and President of the Church, the First Presidency, the President and acting President " +
+        "of the Quorum of the Twelve, and the apostles in seniority order; also the latest General Handbook update " +
+        "and general conference dates. Dated, sourced facts that change over time: leadership (First Presidency and Quorum of the Twelve in " +
         "seniority order), handbook (latest General Handbook update and highlights), generalConference (latest " +
         "and next conference dates). Each topic gives the date it was last verified against official sources, the " +
         "sources themselves, and a STALE flag when it is too old to rely on without checking the live page. " +
