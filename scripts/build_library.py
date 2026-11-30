@@ -210,7 +210,7 @@ def build_division(key, lines, meta):
 
         p = {"kind": kind, "text": text}
         fns = []
-        if kind in ("text", "note", "qa"):
+        if kind in ("text", "note", "qa", "heading"):
             fns = FNMARK.findall(text)
             text = FNMARK.sub("", text)
             text = re.sub(r"\s+([,.;:!?])", r"\1", text)
