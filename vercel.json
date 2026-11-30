@@ -1,5 +1,19 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [{ "source": "/mcp", "destination": "/api/mcp" }],
-  "functions": { "api/mcp.js": { "maxDuration": 30, "includeFiles": "data/**" } }
+  "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    }
+  ],
+  "functions": {
+    "api/mcp.js": {
+      "maxDuration": 30,
+      "includeFiles": "data/**"
+    }
+  }
 }

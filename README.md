@@ -4,6 +4,7 @@ A small, read-only [MCP](https://modelcontextprotocol.io) server for **Porter As
 
 - **Address:** `https://porter-assistant-mcp.vercel.app/mcp` (Streamable HTTP, no sign-in)
 - **Stores nothing.** Every request is answered and forgotten. No accounts, cookies or logs of what people ask.
+- **Privacy page:** `https://porter-assistant-mcp.vercel.app/privacy` (source: `public/privacy.html`)
 
 ## Tools
 

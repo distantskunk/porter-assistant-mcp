@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porter Assistant connector: privacy</title>
+<style>
+  body { font: 17px/1.6 Georgia, "Times New Roman", serif; max-width: 40rem; margin: 2.5rem auto; padding: 0 1.25rem; color: #2b2620; background: #fbf8f2; }
+  h1 { font-size: 1.6rem; margin-bottom: .2rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  p.meta { color: #6b6257; margin-top: 0; } code { font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>Porter Assistant connector: privacy</h1>
+<p class="meta">Effective November 29, 2026</p>
+
+<p>Porter Assistant is an unofficial study plugin for Claude. It is not a product of The Church of Jesus Christ of Latter-day Saints. This page covers the Porter Assistant connector at <code>porter-assistant-mcp.vercel.app/mcp</code>, which the plugin uses to search its library and check scripture references.</p>
+
+<h2>What the connector receives</h2>
+<p>Only what Claude sends when it uses one of the connector's tools: a search phrase or quotation, a passage ID, the name of a book in the library, or a list of scripture references. It does not receive your name, account, email, conversation history or anything else from your chat.</p>
+
+<h2>What it keeps</h2>
+<p>Nothing. Each request is answered and forgotten. There are no accounts, sign-ins, cookies, analytics or tracking, and request contents are not stored or logged. The hosting service, Vercel, keeps standard request records (time, address requested, response status) for operating the service, and error messages if the connector fails.</p>
+
+<h2>What it sends anywhere else</h2>
+<p>Nothing. The connector looks up answers in its own copy of five public-domain books and its own table of scripture chapters. It calls no other service.</p>
+
+<h2>Claude</h2>
+<p>Your conversation with Claude, including tool calls to this connector, is handled by Anthropic under its own privacy policy.</p>
+
+<h2>Changes</h2>
+<p>If this changes, this page will be updated and its effective date changed.</p>
+</body>
+</html>

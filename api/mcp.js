@@ -7,7 +7,7 @@ import { z } from "zod";
 import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 
-const VERSION = "0.2.1";
+const VERSION = "0.2.2";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
