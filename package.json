@@ -1,0 +1,13 @@
+{
+  "name": "porter-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Porter Assistant connector: scripture reference checking and a searchable public-domain library for Latter-day Saint gospel study.",
+  "license": "MIT",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "3.25.76"
+  }
+}

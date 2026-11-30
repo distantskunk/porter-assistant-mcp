@@ -1,0 +1,12 @@
+import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
+const url = new URL(process.argv[2]);
+const client = new Client({ name: "porter-test", version: "0.0.1" });
+await client.connect(new StreamableHTTPClientTransport(url));
+console.log("server:", JSON.stringify(client.getServerVersion()));
+const { tools } = await client.listTools();
+for (const t of tools) console.log("tool:", t.name, "| readOnly:", t.annotations?.readOnlyHint, "| params:", Object.keys(t.inputSchema.properties));
+const r = await client.callTool({ name: "check_scripture_references", arguments: { references: process.argv[3] } });
+console.log(r.content[0].text);
+console.log("structured results:", r.structuredContent.results.length, "| isError:", !!r.isError);
+await client.close();

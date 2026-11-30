@@ -1,0 +1,17 @@
+import { search, getPassage, listLibrary, library } from "../lib/library.js";
+const t0 = Date.now(); const L = library(); console.log("load+index ms:", Date.now() - t0, "searchable passages:", L.N);
+const show = (label, r) => { console.log(`\n## ${label}  [${r.mode}, total ${r.total}]`); for (const x of r.results.slice(0, 4)) console.log(` ${x.id}  ${x.citation}\n    ${x.snippet.slice(0, 160)}`); };
+const time = (f) => { const s = Date.now(); const r = f(); console.log("   (ms:", Date.now() - s, ")"); return r; };
+show("Brigham Young: all truth", time(() => search({ query: "religion embraces all truth", work: "dby" })));
+show("Exact: faith is the assurance", time(() => search({ query: '"faith is the assurance which men have"' })));
+show("Exact miss (fake quote)", search({ query: '"the glory of God is love"' }));
+show("Gethsemane agony", search({ query: "Gethsemane agony bleed every pore", work: "jtc" }));
+show("Lectures on Faith sacrifice", search({ query: "religion that does not require the sacrifice of all things" }));
+show("Apostasy causes", search({ query: "external causes persecution", work: "ga" }));
+show("Word of Wisdom (any)", search({ query: "Word of Wisdom" }));
+console.log("\n## get_passage dby.1.2"); console.log(JSON.stringify(getPassage({ id: "dby.1.2" }), null, 1).slice(0, 900));
+const jq = search({ query: "Gethsemane", work: "jtc", limit: 1 }).results[0];
+console.log("\n## get_passage", jq.id); console.log(JSON.stringify(getPassage({ id: jq.id, after: 1 }), null, 1).slice(0, 1400));
+console.log("\n## errors:", getPassage({ id: "jtc.99.1" }).error, "|", getPassage({ id: "x" }).error, "|", getPassage({ id: "lof.1.9999" }).error);
+console.log("\n## list:", JSON.stringify(listLibrary()).slice(0, 400));
+console.log("## list jtc ch5:", JSON.stringify(listLibrary({ work: "jtc" }).divisions[4]).slice(0, 400));
