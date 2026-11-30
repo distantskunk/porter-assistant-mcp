@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.3";
+const VERSION = "0.3.4";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)

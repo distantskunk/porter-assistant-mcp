@@ -47,11 +47,15 @@ Passage IDs are stable as long as the source texts don't change.
 
 ## Current facts and the weekly check
 
-`data/current.json` holds the time-sensitive facts. Each topic has `verifiedOn` and `sources`. A weekly scheduled Claude task (the Porter facts check) reads the official pages, updates this file, redeploys, and messages Ken only when a fact changes. Rules for any edit, by hand or by the check:
+`data/current.json` holds the time-sensitive facts. Each topic has `verifiedOn` and `sources`. A weekly scheduled Claude task (the Porter facts check, Mondays at 12:15 PM Mountain) reads the official pages, updates this file, pushes to `main`, and messages Ken only when a fact changes. Vercel deploys every push to `main` automatically. Rules for any edit, by hand or by the check:
 
 - Change a fact only from an official page (ChurchofJesusChrist.org, including Newsroom). Add that page to `sources`.
 - Bump `verifiedOn` only for topics actually re-checked.
 - If official sources disagree or a page can't be read, leave the topic as is and report it.
+
+## Hosting
+
+Vercel, Hobby plan, in its own account (team SkunkBots), separate from Ken's other projects so Porter's usage can't affect them. The project is connected to this repository: every push to `main` deploys to production at `porter-assistant-mcp.vercel.app`. Moved from the JustShareOils team on 2026-11-30.
 
 ## Development
 
