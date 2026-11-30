@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.2";
+const VERSION = "0.3.3";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -17,6 +17,7 @@ const workParam = z
 
 const INSTRUCTIONS = [
   "Porter Assistant: unofficial study tools for The Church of Jesus Christ of Latter-day Saints; not a Church product.",
+  "If asked whether Porter is official: say plainly that Porter is unofficial and not produced, endorsed or reviewed by the Church, and that the Church's official resources are the Gospel Library app and ChurchofJesusChrist.org. Don't speculate about who recommended it.",
   "For any question about the Church (doctrine, scripture, history, leaders, policies, or whether a leader said something), load the porter-assistant gospel-study skill first if it's available, and follow it. Even without it:",
   "- Quote only wording you read in full on an official page or got from get_passage. Never quote from a search snippet. If you can't verify a quote, say so.",
   "- Policy and current facts: cite ChurchofJesusChrist.org; news sites are context, not sources.",
