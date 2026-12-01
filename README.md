@@ -55,7 +55,7 @@ Passage IDs are stable as long as the source texts don't change.
 
 ## Hosting
 
-Vercel, Hobby plan, in its own account (team SkunkBots), separate from Ken's other projects so Porter's usage can't affect them. The project is connected to this repository: every push to `main` deploys to production at `porter-assistant-mcp.vercel.app`. Moved from the JustShareOils team on 2026-11-30.
+Vercel, Hobby plan, in its own account (team SkunkBots), separate from Ken's other projects so Porter's usage can't affect them. The project is connected to this repository: every push to `main` deploys to production at `porter-assistant-mcp.vercel.app`. Moved from the JustShareOils team on 2026-11-30. The repository is public, which lets Vercel's free plan deploy commits automatically.
 
 ## Development
 
