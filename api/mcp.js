@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.5";
+const VERSION = "0.3.6";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -49,7 +49,7 @@ function buildServer() {
           .max(2000)
           .describe("References separated by semicolons, commas or new lines, e.g. 'Alma 32:21; Moroni 10:4-5'"),
       },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Check scripture references" },
     },
     async ({ references }) => {
       const results = checkAll(references).slice(0, 100);
@@ -81,7 +81,7 @@ function buildServer() {
         exact: z.boolean().optional().describe("Treat the query as an exact quotation (same as wrapping it in double quotes)"),
         limit: z.number().int().min(1).max(20).optional().describe("Number of results, default 8"),
       },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Search Porter's library" },
     },
     async ({ query, work, exact, limit }) => {
       const r = search({ query, work, exact: !!exact, limit: limit ?? 8 });
@@ -118,7 +118,7 @@ function buildServer() {
         before: z.number().int().min(0).max(10).optional().describe("Passages to include before it"),
         after: z.number().int().min(0).max(10).optional().describe("Passages to include after it"),
       },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Get a passage" },
     },
     async ({ id, before, after }) => {
       const r = getPassage({ id, before: before ?? 0, after: after ?? 0 });
@@ -136,7 +136,7 @@ function buildServer() {
         "chapters or lectures with titles, section headings and the first passage ID of each, to browse or to " +
         "start reading a chapter with get_passage.",
       inputSchema: { work: workParam },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "List Porter's library" },
     },
     async ({ work }) => {
       const r = listLibrary({ work });
@@ -158,7 +158,7 @@ function buildServer() {
       inputSchema: {
         date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("Date as YYYY-MM-DD; defaults to today in Mountain Time"),
       },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Come, Follow Me for a date" },
     },
     async ({ date }) => {
       const r = comeFollowMe({ date });
@@ -182,7 +182,7 @@ function buildServer() {
       inputSchema: {
         topic: z.enum(TOPICS).optional().describe("leadership, handbook or generalConference; omit for all"),
       },
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Current Church facts" },
     },
     async ({ topic }) => {
       const r = currentFacts({ topic });
