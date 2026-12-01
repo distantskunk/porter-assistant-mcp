@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.4";
+const VERSION = "0.3.5";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -150,7 +150,7 @@ function buildServer() {
     {
       title: "Come, Follow Me for a date",
       description:
-        "Use this for \"what's this week's Come, Follow Me\" and similar questions, before searching the web. " +
+        "Answers \"what's this week's Come, Follow Me\" and similar questions. " +
         "Get the Come, Follow Me—For Home and Church reading for a date (default: today in Mountain Time): " +
         "the week, scripture block, lesson number and link to the lesson on ChurchofJesusChrist.org, plus next " +
         "week's reading and notes such as Primary fifth-Sunday or fast-Sunday lessons. Covers late 2026 (Old " +
@@ -172,12 +172,11 @@ function buildServer() {
     {
       title: "Current Church facts",
       description:
-        "Use this first, before searching the web, for who currently leads The Church of Jesus Christ of Latter-day " +
-        "Saints: the prophet and President of the Church, the First Presidency, the President and acting President " +
-        "of the Quorum of the Twelve, and the apostles in seniority order; also the latest General Handbook update " +
-        "and general conference dates. Dated, sourced facts that change over time: leadership (First Presidency and Quorum of the Twelve in " +
-        "seniority order), handbook (latest General Handbook update and highlights), generalConference (latest " +
-        "and next conference dates). Each topic gives the date it was last verified against official sources, the " +
+        "Returns who currently leads The Church of Jesus Christ of Latter-day Saints (the prophet and President of " +
+        "the Church, the First Presidency, the President and acting President of the Quorum of the Twelve, and the " +
+        "apostles in seniority order), the latest General Handbook update, and general conference dates. Topics: " +
+        "leadership, handbook (latest update and highlights), generalConference (latest and next conference dates). " +
+        "Each topic gives the date it was last verified against official sources, the " +
         "sources themselves, and a STALE flag when it is too old to rely on without checking the live page. " +
         "Omit topic to get all three.",
       inputSchema: {
