@@ -8,7 +8,7 @@ import { checkAll } from "../lib/refs.js";
 import { search, getPassage, listLibrary, WORKS } from "../lib/library.js";
 import { comeFollowMe, currentFacts, TOPICS } from "../lib/current.js";
 
-const VERSION = "0.3.6";
+const VERSION = "0.3.7";
 const READ_ONLY = { readOnlyHint: true, openWorldHint: false, idempotentHint: true };
 const workParam = z
   .enum(WORKS)
@@ -74,7 +74,7 @@ function buildServer() {
         "'Gethsemane agony' or 'Word of Wisdom'. Quote check: put the quotation in double quotes, or set exact, to " +
         "find passages containing that exact wording (case and punctuation ignored; '…' or '...' allows a gap). " +
         "If a quote check finds nothing, the closest passages are returned instead, clearly marked. Results are " +
-        "snippets with citations and IDs; call get_passage with an ID for the full text before quoting.",
+        "snippets with citations and IDs; get_passage returns the full text for an ID.",
       inputSchema: {
         query: z.string().min(2).max(500).describe("Words or a topic, or a quotation wrapped in double quotes"),
         work: workParam,
